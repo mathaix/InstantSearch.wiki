@@ -1,4 +1,5 @@
 This is my solution to a Hiring puzzle posted on the ITA Software site.
+
 Description of the puzzle is shown below.
 
 Instant Search
