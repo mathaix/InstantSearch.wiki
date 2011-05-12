@@ -17,4 +17,8 @@ Please submit a WAR file, configuration instructions, your source code, and any 
  
 
 Resources XMLHttpRequest, StAX, Apache Tomcat, Mozilla Firefox, Eclipse
+
+[[http://www.itasoftware.com/careers/work-at-ita/PuzzleFiles/nrhp-screenshot.png]]
+
+
  
