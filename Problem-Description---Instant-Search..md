@@ -1,4 +1,4 @@
-This is my solution to a Hiring puzzle posted on the ITA Software site.
+This is my solution to a Hiring puzzle posted on the ITA Software site. [[http://www.itasoftware.com/careers/work-at-ita/hiring-puzzles.html]]
 
 Description of the puzzle is shown below.
 
